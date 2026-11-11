@@ -32,8 +32,8 @@ do
     --ram="${MEMORY}" \
     --vcpus="${CPUS}" \
     --disk size=25 \
-    --boot uefi,hd,network \
-    --boot firmware.feature0.name=secure-boot,firmware.feature0.enabled=no \
+    --boot hd,network \
+    --boot loader=/usr/share/OVMF/OVMF_CODE_4M.fd,loader.readonly=yes,loader.type=pflash,nvram.template=/usr/share/OVMF/OVMF_VARS_4M.fd \
     --import \
     --network network=baremetal-e2e,mac="${BOOT_MAC_ADDRESS}" \
     --noautoconsole \
