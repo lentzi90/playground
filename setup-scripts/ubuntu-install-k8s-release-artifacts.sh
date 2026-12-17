@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
 
-KUBERNETES_VERSION="${KUBERNETES_VERSION:-v1.35.0}"
+KUBERNETES_VERSION="${KUBERNETES_VERSION:-v1.38.0}"
 # KUBERNETES_VERSION="$(curl -sSL https://dl.k8s.io/release/stable.txt)"
 
 # Kubernetes release tooling
 # See https://github.com/kubernetes/release/releases
-RELEASE_VERSION="${RELEASE_VERSION:-v0.18.0}"
+RELEASE_VERSION="${RELEASE_VERSION:-v0.24.1}"
 
 # https://github.com/kubernetes-sigs/cri-tools/releases
-CRICTL_VERSION="v1.35.0"
+CRICTL_VERSION="v1.38.0"
 
 # https://github.com/containernetworking/plugins/releases
-CNI_PLUGINS_VERSION="v1.9.0"
+CNI_PLUGINS_VERSION="v1.10.0"
 
 ARCH=$(dpkg --print-architecture)
 
